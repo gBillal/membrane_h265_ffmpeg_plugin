@@ -58,6 +58,10 @@ defmodule DecoderTest do
       perform_decoding_test("30-720p-rext", ctx.tmp_dir, 3000)
     end
 
+    test "decode 10 480p frames with main10 profile", ctx do
+      perform_decoding_test("10-480p-main10", ctx.tmp_dir, 3000)
+    end
+
     test "decode 30 480p frames with no b-frames", ctx do
       perform_decoding_test("30-480p-no-bframes", ctx.tmp_dir, 3000)
     end
