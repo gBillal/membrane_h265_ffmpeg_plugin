@@ -29,7 +29,9 @@ defmodule Membrane.H265.FFmpeg.Decoder do
 
   def_output_pad :output,
     flow_control: :auto,
-    accepted_format: %RawVideo{pixel_format: format, aligned: true} when format in [:I420, :I422]
+    accepted_format:
+      %RawVideo{pixel_format: format, aligned: true}
+      when format in [:I420, :I422, :I420_10LE]
 
   @impl true
   def handle_init(_ctx, opts) do

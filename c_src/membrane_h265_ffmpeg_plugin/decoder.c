@@ -193,6 +193,9 @@ UNIFEX_TERM get_metadata(UnifexEnv *env, State *state) {
   case AV_PIX_FMT_YUV422P:
     pix_format = "I422";
     break;
+  case AV_PIX_FMT_YUV420P10LE:
+    pix_format = "I420_10LE";
+    break;
   default:
     return get_metadata_result_error_pix_fmt(env);
   }
