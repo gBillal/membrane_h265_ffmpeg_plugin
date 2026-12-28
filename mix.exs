@@ -1,7 +1,7 @@
 defmodule Membrane.H265.FFmpeg.Plugin.Mixfile do
   use Mix.Project
 
-  @version "0.4.3"
+  @version "0.5.0"
   @github_url "https://github.com/gBillal/membrane_h265_ffmpeg_plugin"
 
   def project do
@@ -9,7 +9,7 @@ defmodule Membrane.H265.FFmpeg.Plugin.Mixfile do
       app: :membrane_h265_ffmpeg_plugin,
       compilers: [:unifex, :bundlex] ++ Mix.compilers(),
       version: @version,
-      elixir: "~> 1.13",
+      elixir: "~> 1.17",
       elixirc_paths: elixirc_paths(Mix.env()),
       start_permanent: Mix.env() == :prod,
       deps: deps(),
